@@ -63,7 +63,6 @@ impl VerifyResult {
 }
 
 /// Configuration for OpenKitx403
-#[derive(Clone)]
 pub struct Config {
     pub audience: String,
     pub issuer: String,
